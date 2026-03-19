@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.34916.146
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{EC5551DA-CDA6-4327-AA36-7D6875CBF2AB}"
+	ProjectSection(SolutionItems) = preProject
+		.github\workflows\dotnet.yml = .github\workflows\dotnet.yml
+		README.md = README.md
+	EndProjectSection
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Antispam", "Antispam\Antispam.csproj", "{866D410F-783A-4DEA-8274-95985F17824B}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Antispam.Test", "Antispam.Test\Antispam.Test.csproj", "{E4BC16D7-DD2B-4387-84B2-F78056A9F073}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{866D410F-783A-4DEA-8274-95985F17824B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{866D410F-783A-4DEA-8274-95985F17824B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{866D410F-783A-4DEA-8274-95985F17824B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{866D410F-783A-4DEA-8274-95985F17824B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E4BC16D7-DD2B-4387-84B2-F78056A9F073}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E4BC16D7-DD2B-4387-84B2-F78056A9F073}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E4BC16D7-DD2B-4387-84B2-F78056A9F073}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E4BC16D7-DD2B-4387-84B2-F78056A9F073}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {338D9E90-5CD0-47B6-BD17-25DAF0A72581}
+	EndGlobalSection
+EndGlobal
